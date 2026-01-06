@@ -1,0 +1,30 @@
+import React from "react";
+import BadAbout from '../assets/badabout.png';
+import BadBuy from '../assets/badbuy.png';
+import BadContact from '../assets/badcontact.png';
+import BadDash from '../assets/baddashboard.png'
+import BadFeatures from '../assets/badfeatures.png';
+import BadFooter from '../assets/badfooter.png';
+import BadHero from '../assets/badhero.png';
+import BadImg from '../assets/badimg.png';
+import BadProperties from '../assets/badproperties.png';
+import CreatorQr from '../assets/creator qr_4.png';
+import QrUi from '../assets/qr ui.jpg';
+import UiHero from '../assets/ui hero (1).png';
+import UiTesti from '../assets/ui qr testi.png';
+import UiQr from '../assets/ui qr.png';
+import Card from '../assets/wwe card.png';
+import Footer from '../assets/wwe footer.png';
+import WweHero from '../assets/wwe hero.png';
+import WwePlay from '../assets/wwe Play Page BATTLEGROUND.png';
+import WweWoman from '../assets/wwe WOMAN PAGE.png';
+import QrWall from '../assets/wall.png';
+import BadLogo from '../assets/LOGO_2.png'
+
+const data = [
+    {id:1, name:"QR Code Generator", img1:{QrWall}, img2:{QrUi}, img3:{UiHero}, img4:{UiQr}, img5:{UiTesti}, description1:"A minimal and user-friendly QR code generator designed to makecreating QR codes fast and effortless. The interface focuses on clarity and simplicity, allowing users to generate and download QR codes with ease.", description2:"A minimal QR code generator focused on clarity and fastinteraction.", description3:" A dedicated QR listing page to view and manage saved QR codes.", description4:" Clean testimonial section to highlight user feedback clearly.", featurename1:"Minimal Interface", featuredescription1:"Clean and distraction-free UI focused on quick QR generation.", featurename2:"Instant Preview & Download", featuredescription2:"Users can generate, preview and download QR codes instantly.", featurename3:"Clear User Flow", featuredescription3:"Simple input-first flow with instant visual feedback.", featurename4:"Organized QR Access", featuredescription4:"Structured layout to easily view and scan saved QR codes.", category:"UI" },
+    {id:2, name:"Be A Dealer", img1:{BadImg}, img2:{BadLogo}, img3:{BadHero}, img4:{BadProperties}, img5:{BadDash}, description1:"BAD (Be A Dealer) is a game-based property trading experience where users buy and sell virtual real estate. The project focuses on simulating decision-making, risk evaluation, and profit-based strategies in an interactive and engaging way.", description2:"Users act as property dealers, purchasing properties, tracking value changes, and selling at the right time to maximize profit. Every decision directly impacts the user’s balance and progression in the game.", description3:"Users act as property dealers, purchasing properties, tracking value changes, and selling at the right time to maximize profit. Every decision directly impacts the user’s balance and progression in the game.", description4:"Users act as property dealers, purchasing properties, tracking value changes, and selling at the right time to maximize profit. Every decision directly impacts the user’s balance and progression in the game.", featurename1:"Game-Styled Property Cards", featuredescription1:"Each property is presented as a visual card displaying price, value trends, and profit indicators for quick understanding.", featurename2:"Simplified Buy & Sell Flow", featuredescription2:"The buying and selling process is designed with minimal steps to ensure smooth and fast gameplay.", featurename3:"Clear Financial Feedback", featuredescription3:"Profits, losses, and balance updates are communicated instantly through visual cues such as colors, icons, and motion.", featurename4:"Engaging Dealer Experience", featuredescription4:"The interface blends real-estate visuals with game mechanics to keep the experience both strategic and enjoyable.", category:"UI"},
+    {id:3, name:"WRCE – WWE Card Battle Game", img1:{WweHero}, img2:{Footer}, img3:{WwePlay}, img4:{WweWoman}, img5:{Card}, description1:"WRCE is an interactive WWE-inspired card battle game where players compete using wrestler cards to win prestigious championship belts. Each card represents a wrestler with unique power stats and abilities, and the outcome of every match is determined by strategic card selection and power comparison.", description2:"Players select their cards and battle against opponents.The player with the higher combined card power wins the match and earns iconic WWE belts such as the Universal Championship and World Heavyweight Championship.", description3:"Players select their cards and battle against opponents.The player with the higher combined card power wins the match and earns iconic WWE belts such as the Universal Championship and World Heavyweight Championship.", description4:"Players select their cards and battle against opponents.The player with the higher combined card power wins the match and earns iconic WWE belts such as the Universal Championship and World Heavyweight Championship.", featurename1:"Power-Driven Decision Making", featuredescription1:"Each card clearly displays power ratings and abilities, allowing players to make informed and strategic choices during gameplay.", featurename2:"Belt-Based Progression System", featuredescription2:"Championship belts act as visual rewards and progression milestones, clearly communicating achievement and status within the game.", featurename3:"Detail-Focused Card UI", featuredescription3:"Cards include wrestler name, power stats, special abilities, and belt eligibility — all presented in a clean, uncluttered layout.", featurename4:"Instant Match Feedback", featuredescription4:"After every match, players receive immediate visual feedback showing the winner, power comparison, and earned belts", category:"UI"}
+]
+
+export default data;
